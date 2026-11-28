@@ -448,3 +448,9 @@ Scheduled day off from coding
 - Continued compiling needed before building classes. 
 - Read Section 9.4 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/InfernoJockey
+
+# Saturday, 28 November, 2026
+## Day 61 of 1,000 Days of Code for TeckFirst
+- Continued compiling needed before building classes. 
+- Read Section 9.5 of A Philosophy of Software Design.
+- https://github.com/TeckFirst/InfernoJockey
