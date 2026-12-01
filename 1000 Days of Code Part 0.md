@@ -454,3 +454,9 @@ Scheduled day off from coding
 - Continued compiling needed before building classes. 
 - Read Section 9.5 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/InfernoJockey
+
+# Monday, 30 November, 2026
+## Day 62 of 1,000 Days of Code for TeckFirst
+- Learned about better Vibe Coding Strategies. 
+- Read Section 9.6 of A Philosophy of Software Design.
+- https://github.com/TeckFirst/InfernoJockey
