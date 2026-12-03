@@ -466,3 +466,9 @@ Scheduled day off from coding
 - Wrote exhaustive feature list for Inferno Jockey 
 - Read Section 9.7 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/InfernoJockey
+
+# Wednesday, 2 December, 2026
+## Day 64 of 1,000 Days of Code for TeckFirst
+- Refined Details Document, and got initial scripts built. 
+- Read Section 9.8 and 9.9 of A Philosophy of Software Design.
+- https://github.com/TeckFirst/InfernoJockey
