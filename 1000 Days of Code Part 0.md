@@ -472,3 +472,8 @@ Scheduled day off from coding
 - Refined Details Document, and got initial scripts built. 
 - Read Section 9.8 and 9.9 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/InfernoJockey
+
+# Thursday, 3 December, 2026
+## Day 65 of 1,000 Days of Code for TeckFirst
+- Started planning habit tracker app. 
+- Read Section 10.0 of A Philosophy of Software Design.
