@@ -501,5 +501,6 @@ Scheduled day off from coding
 
 # Monday, 7 December, 2026
 ## Day 68 of 1,000 Days of Code for TeckFirst
-- Set goals for V6.0 of TeckFirst Habit Builder
+- Set goals for V6.0 and V7.0 of TeckFirst Habit Builder
 - V6.0: TeckFirst Habit Helper V6.0 introduces the AI-powered Habit Breaker, combining personal "Why" reminders, daily routine trigger discovery, friend accountability alerts, and tailored practice exercises to help you replace unwanted habits with positive ones.
+- V7.0: TeckFirst Habit Helper V7.0 introduces Intentional Rest, analyzing your routines to help you prune overload, turn downtime into genuine recovery, and receive gentle reminders on the power of rest so you can approach every day with full energy and intention.
