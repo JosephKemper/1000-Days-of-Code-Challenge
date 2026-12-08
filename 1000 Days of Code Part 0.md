@@ -496,4 +496,5 @@ Scheduled day off from coding
 - V2.0: TeckFirst Habit Helper V2.0 adds smart habit reports that highlight where you struggle, reveal timing and bounce-back patterns, and help you adjust your routines without streak guilt.
 - V3.0: TeckFirst Habit Helper V3.0 introduces the Reverse Habit Builder, letting you start with unscheduled activities, log when they naturally happen, and turn real-world patterns into a sustainable habit schedule.
 - V4.0: TeckFirst Habit Helper V4.0 keeps the entire single-device experience 100% free with zero data collection, while introducing an optional monthly subscription that unlocks seamless cloud sync across your phone, tablet, and a new Wear OS smartwatch app for quick check-offs right from your wrist.
+- V5.0: TeckFirst Habit Helper V5.0 brings the full habit-tracking experience—including flexible intervals, smart struggle reports, the Reverse Habit Builder, and real-time multi-device cloud sync—to iPhone and iPad using shared Kotlin Multiplatform code.
 - Read Section 10.3 of A Philosophy of Software Design.
