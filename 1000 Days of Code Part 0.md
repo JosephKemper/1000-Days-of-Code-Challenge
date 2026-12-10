@@ -499,10 +499,15 @@ Scheduled day off from coding
 - V5.0: TeckFirst Habit Helper V5.0 brings the full habit-tracking experience—including flexible intervals, smart struggle reports, the Reverse Habit Builder, and real-time multi-device cloud sync—to iPhone and iPad using shared Kotlin Multiplatform code.
 - Read Section 10.3 of A Philosophy of Software Design.
 
-# Monday, 7 December, 2026
+# Tuesday, 8 December, 2026
 ## Day 69 of 1,000 Days of Code for TeckFirst
 - Set goals for V6.0 and V7.0 of TeckFirst Habit Builder
 - V6.0: TeckFirst Habit Helper V6.0 introduces the AI-powered Habit Breaker, combining personal "Why" reminders, daily routine trigger discovery, friend accountability alerts, and tailored practice exercises to help you replace unwanted habits with positive ones.
 - V7.0: TeckFirst Habit Helper V7.0 introduces Intentional Rest, analyzing your routines to help you prune overload, turn downtime into genuine recovery, and receive gentle reminders on the power of rest so you can approach every day with full energy and intention.
 - Started building TeckFirst Habit Helper V0.1 
-- Read Section 10.3 of A Philosophy of Software Design.
+- Read Section 10.4 of A Philosophy of Software Design.
+
+# Wednesday, 9 December, 2026
+## Day 70 of 1,000 Days of Code for TeckFirst
+- Learend how to use Android Studio. 
+- Read Section 10.5 of A Philosophy of Software Design.
