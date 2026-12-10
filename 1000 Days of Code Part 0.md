@@ -509,5 +509,5 @@ Scheduled day off from coding
 
 # Wednesday, 9 December, 2026
 ## Day 70 of 1,000 Days of Code for TeckFirst
-- Learend how to use Android Studio. 
+- Learned how to use Android Studio. 
 - Read Section 10.5 of A Philosophy of Software Design.
