@@ -517,3 +517,9 @@ Scheduled day off from coding
 - Finished and tested TeckFirst Habit Helper V0.1  
 - Read Section 10.6 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/TeckFirstHabitHelper
+
+# Friday, 11 December, 2026
+## Day 71 of 1,000 Days of Code for TeckFirst
+- Set up Android Studio to be able to use an AI Agent inside of Android Studio. 
+- Read Section 10.6 of A Philosophy of Software Design.
+- https://github.com/TeckFirst/TeckFirstHabitHelper
