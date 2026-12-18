@@ -559,3 +559,18 @@ Scheduled day off from coding
 - Added functionality to get notifications.
 - Read Section 12.0 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/TeckFirstHabitHelper
+
+# Thursday, 17 December, 2026
+## Day 75 of 1,000 Days of Code for TeckFirst
+- Upgraded TeckFirst Habit Helper app to V0.8
+- Added friendly reminders to get back on track when habits are missed. 
+- Gave option to either makeup a missed habit, or restart. 
+- Ensured user is not punished for missing a day. 
+- Upgraded TeckFirst Habit Helper app to V0.9
+- Added import and export of data through JSON file. 
+- Added Data summary
+- Added Version Info
+- Ensured that importing malformed or incompatible file will never modify or erase existing data. 
+- Confirmed all data is stored only on local device with no cloud account used or needed. 
+- Read Section 12.1 of A Philosophy of Software Design.
+- https://github.com/TeckFirst/TeckFirstHabitHelper
