@@ -572,5 +572,10 @@ Scheduled day off from coding
 - Added Version Info
 - Ensured that importing malformed or incompatible file will never modify or erase existing data. 
 - Confirmed all data is stored only on local device with no cloud account used or needed. 
+- Upgraded TeckFirst Habit Helper app to V0.9.1
+- Added Dark Mode to app. 
+- Added Light Mode to app. 
+- Added System Default Mode to app. 
+- Set System Default Mode as default Mode in app. 
 - Read Section 12.1 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/TeckFirstHabitHelper
