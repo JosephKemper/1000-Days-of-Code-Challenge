@@ -579,3 +579,23 @@ Scheduled day off from coding
 - Set System Default Mode as default Mode in app. 
 - Read Section 12.1 of A Philosophy of Software Design.
 - https://github.com/TeckFirst/TeckFirstHabitHelper
+
+# Friday, 18 December, 2026
+## Day 76 of 1,000 Days of Code for TeckFirst
+- Renumbered App version numbers
+- Updated TeckFirst Habit Helper app to V98
+- Added temporary habit tracking
+- You can now track habits/tasks for a specific number of completions or until a specific date. 
+- Upgraded TeckFirst Habit Helper app to V105
+- Finished phase one development plans. 
+- Got app ready to be published on the Google Play Store. 
+- Started setting up app for release in Google Play Store
+- Read Section 12.2 of A Philosophy of Software Design.
+- https://github.com/TeckFirst/TeckFirstHabitHelper
+
+# Friday, 18 December, 2026
+## Day 77 of 1,000 Days of Code for TeckFirst
+- Fixed the android emulator so I could get the app running again. 
+- Grabbed a bunch of screenshots of the TeckFirst Habit Helper app (testing it in the process)
+- Read Section 12.2 of A Philosophy of Software Design.
+- https://github.com/TeckFirst/TeckFirstHabitHelper
